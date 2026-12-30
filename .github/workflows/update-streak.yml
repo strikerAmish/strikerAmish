@@ -33,6 +33,14 @@ jobs:
             git push
           fi
 
+      - name: Generate Live SDE Snapshot & LeetCode Progress cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          LEETCODE_USERNAME: strikeramish
+        run: |
+          python3 scripts/generate_live_cards.py --out-dir /tmp/stats-cache
+
       - name: Fetch fresh streak card
         run: |
           TS=$(date +%s)
