@@ -170,8 +170,6 @@ def render_sde_snapshot(gh: dict, lc: dict, timestamp: str) -> str:
     langs_json = html.escape(json.dumps(gh["langs"]))
     repos_num = gh["public_repos"]
     lc_num = lc["solved"]
-    ts_esc = html.escape(timestamp)
-    cursor_x = int(24 + 10 + (4 + len(timestamp)) * 7.6 + 8)
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="560" height="278" viewBox="0 0 560 278" role="img" aria-label="Live SDE Snapshot for {html.escape(DISPLAY_NAME)}">
   <defs>
@@ -210,10 +208,6 @@ def render_sde_snapshot(gh: dict, lc: dict, timestamp: str) -> str:
 
   <text x="280" y="24.5" text-anchor="middle" class="mono title">sde-status --live</text>
 
-  <!-- Synced pill -->
-  <circle cx="483" cy="20.5" r="3.5" fill="#34d399"/>
-  <text x="492" y="24" class="mono synced">SYNCED</text>
-
   <!-- Terminal body -->
   <text x="24" y="70" class="mono"><tspan class="prompt">$</tspan><tspan class="cmd"> whoami --sde</tspan></text>
   <text x="24" y="94" class="mono brace">{{</text>
@@ -225,8 +219,8 @@ def render_sde_snapshot(gh: dict, lc: dict, timestamp: str) -> str:
   <text x="42" y="214" class="mono"><tspan class="key">"latest_repo"</tspan><tspan class="brace">: </tspan><tspan class="str">{latest_json}</tspan><tspan class="brace">,</tspan></text>
   <text x="42" y="238" class="mono"><tspan class="key">"langs"</tspan><tspan class="brace">: </tspan><tspan class="str">{langs_json}</tspan></text>
 
-  <text x="24" y="261" class="mono"><tspan class="brace">}}</tspan><tspan class="comment">  # {ts_esc}</tspan></text>
-  <rect x="{cursor_x}" y="248" width="8" height="15" rx="1.5" fill="#58a6ff" class="cursor"/>
+  <text x="24" y="261" class="mono brace">}}</text>
+  <rect x="38" y="248" width="8" height="15" rx="1.5" fill="#58a6ff" class="cursor"/>
 </svg>
 """
 
@@ -312,8 +306,7 @@ def render_leetcode_card(lc: dict, timestamp: str) -> str:
               stroke-linecap="round"
               stroke-dasharray="{dash_len:.2f} {dash_gap:.2f}"
               transform="rotate(-90)"/>
-      <text x="0" y="7" text-anchor="middle" class="sans big">{solved}</text>
-      <text x="0" y="25" text-anchor="middle" class="mono sub">SOLVED · LIVE</text>
+      <text x="0" y="11" text-anchor="middle" class="sans big">{solved}</text>
     </g>
 
     <!-- Difficulty Bars -->
@@ -336,22 +329,17 @@ def render_leetcode_card(lc: dict, timestamp: str) -> str:
 
     <!-- Bottom Stat Boxes -->
     <g transform="translate(28, 198)">
-      <rect x="0" y="0" width="160" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
-      <text x="14" y="22" class="sans stat-label">Streak</text>
-      <text x="146" y="22" text-anchor="end" class="mono stat-val">{lc["streak"]}d</text>
+      <rect x="0" y="0" width="244" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
+      <text x="16" y="22" class="sans stat-label">Streak</text>
+      <text x="228" y="22" text-anchor="end" class="mono stat-val">{lc["streak"]}d</text>
 
-      <rect x="172" y="0" width="160" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
-      <text x="186" y="22" class="sans stat-label">Active</text>
-      <text x="318" y="22" text-anchor="end" class="mono stat-val">{lc["active_days"]}d</text>
-
-      <rect x="344" y="0" width="160" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
-      <text x="358" y="22" class="sans stat-label">Rank</text>
-      <text x="490" y="22" text-anchor="end" class="sans stat-rank">{rank_str}</text>
+      <rect x="260" y="0" width="244" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
+      <text x="276" y="22" class="sans stat-label">Active</text>
+      <text x="488" y="22" text-anchor="end" class="mono stat-val">{lc["active_days"]}d</text>
     </g>
 
     <!-- Footer -->
-    <text x="28" y="255" class="mono footer">Auto-synced every 6h · leetcode.com/u/{html.escape(LEETCODE_USER)}</text>
-    <text x="532" y="255" text-anchor="end" class="mono footer">{ts_esc}</text>
+    <text x="280" y="255" text-anchor="middle" class="mono footer">leetcode.com/u/{html.escape(LEETCODE_USER)}</text>
   </g>
 </svg>
 """
