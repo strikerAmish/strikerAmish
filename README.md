@@ -76,6 +76,26 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
 
 ---
 
+### Live SDE Snapshot
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/sde-snapshot.svg" width="560" alt="Live SDE Snapshot" />
+</div>
+
+---
+
+### LeetCode Progress
+
+Auto-synced every 6 hours — click card to view profile.
+
+<div align="center">
+  <a href="https://leetcode.com/u/strikeramish/">
+    <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/leetcode-progress.svg" width="560" alt="LeetCode Progress" />
+  </a>
+</div>
+
+---
+
 ### GitHub
 
 <div align="center">
