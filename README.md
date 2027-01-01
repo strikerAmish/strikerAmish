@@ -105,9 +105,16 @@ Other: Deloitte Australia Data Analytics sim (Forage), Standard Chartered Credit
 
 <!-- ALPINE-YEARS-START -->
 <div align="center">
-  <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains.svg" width="100%" alt="2026 Contribution Mountain Range" />
+  <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains.svg" width="100%" alt="2027 Contribution Mountain Range" />
 </div>
 
+<details>
+  <summary><strong>🏔️ 2026</strong></summary>
+  <br>
+  <div align="center">
+    <img src="https://raw.githubusercontent.com/strikerAmish/strikerAmish/stats-cache/contribution-mountains-2026.svg" width="100%" alt="2026 Contribution Mountain Range" />
+  </div>
+</details>
 <details>
   <summary><strong>🏔️ 2025</strong></summary>
   <br>
