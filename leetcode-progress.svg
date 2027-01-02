@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="270" viewBox="0 0 560 270" role="img" aria-label="LeetCode Progress for strikeramish">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0d1b"/>
+      <stop offset="100%" stop-color="#111326"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="560" height="270" rx="14"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+      .title { font-size: 18px; font-weight: 700; fill: #f8fafc; }
+      .badge { font-size: 10.5px; font-weight: 700; fill: #cbd5e1; letter-spacing: 0.7px; }
+      .big { font-size: 32px; font-weight: 800; fill: #f8fafc; }
+      .sub { font-size: 9px; font-weight: 600; fill: #94a3b8; letter-spacing: 0.9px; }
+      .label-easy { font-size: 13px; font-weight: 700; fill: #34d399; }
+      .label-med { font-size: 13px; font-weight: 700; fill: #fbbf24; }
+      .label-hard { font-size: 13px; font-weight: 700; fill: #f87171; }
+      .frac { font-size: 12px; fill: #94a3b8; }
+      .frac-bold { fill: #e2e8f0; font-weight: 600; }
+      .stat-label { font-size: 11px; fill: #94a3b8; }
+      .stat-val { font-size: 13px; font-weight: 700; fill: #f1f5f9; }
+      .stat-rank { font-size: 13px; font-weight: 700; fill: #60a5fa; }
+      .footer { font-size: 10.5px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0.75" y="0.75" width="558.5" height="268.5" rx="14" fill="url(#cardBg)" stroke="#2b2547" stroke-width="1.5"/>
+    <rect x="0" y="0" width="560" height="3.5" fill="url(#topAccent)"/>
+
+    <!-- Header -->
+    <text x="28" y="42" class="sans title">LeetCode Progress</text>
+
+    <rect x="444" y="21" width="88" height="26" rx="13" fill="#161b33" stroke="#2c3358" stroke-width="1"/>
+    <circle cx="462" cy="34" r="3.5" fill="#34d399"/>
+    <text x="472" y="37.5" class="mono badge">SYNCED</text>
+
+    <!-- Donut Ring -->
+    <g transform="translate(106, 122)">
+      <circle cx="0" cy="0" r="46.0" fill="none" stroke="#1e243d" stroke-width="10"/>
+      <circle cx="0" cy="0" r="46.0" fill="none" stroke="url(#ringGrad)" stroke-width="10"
+              stroke-linecap="round"
+              stroke-dasharray="18.00 271.03"
+              transform="rotate(-90)"/>
+      <text x="0" y="11" text-anchor="middle" class="sans big">3</text>
+    </g>
+
+    <!-- Difficulty Bars -->
+    <g transform="translate(240, 82)">
+      <text x="0" y="0" class="sans label-easy">Easy</text>
+      <text x="292" y="0" text-anchor="end" class="mono frac"><tspan class="frac-bold">3</tspan> / 983</text>
+      <rect x="0" y="10" width="292" height="8" rx="4" fill="#1e243d"/>
+      <rect x="0" y="10" width="4.00" height="8" rx="4" fill="#34d399"/>
+
+      <text x="0" y="42" class="sans label-med">Medium</text>
+      <text x="292" y="42" text-anchor="end" class="mono frac"><tspan class="frac-bold">0</tspan> / 2168</text>
+      <rect x="0" y="52" width="292" height="8" rx="4" fill="#1e243d"/>
+      
+
+      <text x="0" y="84" class="sans label-hard">Hard</text>
+      <text x="292" y="84" text-anchor="end" class="mono frac"><tspan class="frac-bold">0</tspan> / 1006</text>
+      <rect x="0" y="94" width="292" height="8" rx="4" fill="#1e243d"/>
+      
+    </g>
+
+    <!-- Bottom Stat Boxes -->
+    <g transform="translate(28, 198)">
+      <rect x="0" y="0" width="244" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
+      <text x="16" y="22" class="sans stat-label">Streak</text>
+      <text x="228" y="22" text-anchor="end" class="mono stat-val">1d</text>
+
+      <rect x="260" y="0" width="244" height="36" rx="8" fill="#13172b" stroke="#252b4a" stroke-width="1"/>
+      <text x="276" y="22" class="sans stat-label">Active</text>
+      <text x="488" y="22" text-anchor="end" class="mono stat-val">4d</text>
+    </g>
+
+    <!-- Footer -->
+    <text x="280" y="255" text-anchor="middle" class="mono footer">leetcode.com/u/strikeramish</text>
+  </g>
+</svg>
